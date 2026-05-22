@@ -1,0 +1,104 @@
+/* Page Background */
+body {
+    background: linear-gradient(to right, #eef7f2, #dff5ec);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Contact Heading */
+h2 {
+    text-align: center;
+    color: #146c43;
+    font-size: 38px;
+    margin-bottom: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+/* Underline Effect */
+h2::after {
+    content: "";
+    width: 100px;
+    height: 4px;
+    background: #198754;
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+/* Accordion Container */
+app-accordion {
+    display: block;
+    width: 85%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+/* Feedback Form */
+.mb-3 {
+    width: 70%;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Label */
+.form-label {
+    font-size: 20px;
+    font-weight: 600;
+    color: #146c43;
+    margin-bottom: 12px;
+    display: block;
+}
+
+/* Input Box */
+.form-control {
+    border-radius: 12px;
+    border: 2px solid #cce3d6;
+    padding: 14px 16px;
+    font-size: 17px;
+    transition: all 0.3s ease;
+    box-shadow: none;
+}
+
+/* Input Focus Effect */
+.form-control:focus {
+    border-color: #198754;
+    box-shadow: 0 0 10px rgba(25, 135, 84, 0.3);
+    outline: none;
+}
+
+/* Placeholder Styling */
+.form-control::placeholder {
+    color: #8a8a8a;
+    font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    app-accordion,
+    .mb-3 {
+        width: 95%;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .form-label {
+        font-size: 18px;
+    }
+
+    .form-control {
+        font-size: 15px;
+    }
+}
